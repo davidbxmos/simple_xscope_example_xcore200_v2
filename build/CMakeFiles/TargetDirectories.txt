@@ -1,5 +1,0 @@
-/Users/davidb/XMOS/Customers/AudioTonix/AllenHeath/xscopeIssue/xScopexCore200_cmake_min_modv2/build/CMakeFiles/edit_cache.dir
-/Users/davidb/XMOS/Customers/AudioTonix/AllenHeath/xscopeIssue/xScopexCore200_cmake_min_modv2/build/CMakeFiles/rebuild_cache.dir
-/Users/davidb/XMOS/Customers/AudioTonix/AllenHeath/xscopeIssue/xScopexCore200_cmake_min_modv2/build/xScope_example/CMakeFiles/xScope_example.dir
-/Users/davidb/XMOS/Customers/AudioTonix/AllenHeath/xscopeIssue/xScopexCore200_cmake_min_modv2/build/xScope_example/CMakeFiles/edit_cache.dir
-/Users/davidb/XMOS/Customers/AudioTonix/AllenHeath/xscopeIssue/xScopexCore200_cmake_min_modv2/build/xScope_example/CMakeFiles/rebuild_cache.dir
