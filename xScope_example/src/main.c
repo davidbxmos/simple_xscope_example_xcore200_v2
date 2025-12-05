@@ -2,7 +2,7 @@
 #include <xcore/channel.h>
 #include <xscope.h>
 
-#define ITERATIONS 10
+#define ITERATIONS 200
 
 /*
  * Note all printf goes over xscope and get printed to the console, the raw xscope values
@@ -29,16 +29,13 @@ void main_thread_a(chanend_t c)
 void main_thread_b(chanend_t c)
 {
   int iterations = chan_in_word(c);
+  int i;
 
-  int accumulation = 0;
-
-  for (int i = 0; i < iterations; i++)
+  for (i = 0; i < iterations; i++)
   {
-    accumulation += 1;
-    printf("Thread 1: Iteration %d Accumulation: %d\n", i, accumulation);
+    printf("Thread 1: Iteration %d \n", i);
     xscope_int(THREAD1_I, i);
-    xscope_int(THREAD1_ACCUMULATION, accumulation);
   }
 
-  chan_out_word(c, accumulation);
+  chan_out_word(c, i);
 }
