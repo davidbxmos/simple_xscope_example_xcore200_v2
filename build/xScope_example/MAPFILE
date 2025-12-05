@@ -1,0 +1,421 @@
+Memory map for node 32770, tile 0
+==================================
+
+Sections:
+
+  Name                 Start    Length
+  -------------------- -------- --------
+  .crt                 00040000 000000ac
+  .init                000400ac 0000001a
+  .fini                000400c6 0000002e
+  .text                00040100 00002140
+  .eh_frame            00042240 00000024
+  .cp.rodata           00042264 0000000c
+  .cp.rodata.4         00042270 00000020
+  .cp.const4           00042290 00000024
+  .cp.rodata.cst4      000422b4 00000020
+  .cp.rodata.string    000422d4 000000ce
+  .ctors               000423a4 00000004
+  .bss                 000423a8 00000000
+  .dtors               000423a8 00000000
+  .dp.data             000423a8 00000030
+  .dp.data.4           000423d8 00000038
+  .dp.rodata           00042410 00000002
+  .dp.bss              00042418 0000000c
+  .dp.bss.4            00042424 0000014c
+  .dp.bss.large        00042570 00000000
+
+Symbols:
+
+  Address  Size     Section              Name
+  -------- -------- -------------------- --------------------
+  00040000 00000000 .crt                 .crt
+  00040000 00000080 .crt                 _start
+  00040000 00000000 .crt                 $s.63
+  00040080 00000008 .crt                 _TrapHandler
+  00040088 00000004 .crt                 _InitChildThread
+  0004008c 00000014 .crt                 _SetupThread
+  000400a0 00000002 .crt                 __register_frame_info_bases
+  000400a2 00000000 .crt                 .crt
+  000400a4 00000008 .crt                 _DoException
+  000400a4 00000000 .crt                 $s.5
+  000400ac 0000001a .init                _init
+  000400ac 00000000 .init                .init
+  000400ac 00000000 .init                $s.64
+  000400ae 00000000 .init                .init
+  000400ae 00000000 .init                $s.5
+  000400bc 00000000 .init                do_ctors_loop
+  000400c4 00000000 .init                do_ctors_end
+  000400c4 00000000 .init                .init
+  000400c4 00000000 .init                $s.4
+  000400c6 00000000 .fini                .fini
+  000400c6 0000002e .fini                _fini
+  000400c6 00000000 .fini                $s.65
+  000400c8 00000000 .fini                .fini
+  000400c8 00000000 .fini                $s.5
+  000400dc 00000000 .fini                do_dtors_loop
+  000400e6 00000000 .fini                do_dtors_end
+  000400f2 00000000 .fini                .fini
+  000400f2 00000000 .fini                $s.5
+  00040100 00000068 .text                _write
+  00040100 00000000 .text                $d.48
+  00040168 00000038 .text                __main__main_tile_0
+  00040168 00000000 .text                $d.86
+  000401a0 00000010 .text                __main__main_tile_0_task_main_thread_a_0
+  000401a0 00000000 .text                $d.87
+  000401b0 00000010 .text                __main__main_tile_0_task_main_thread_b_1
+  000401b0 00000000 .text                $d.88
+  000401c0 00000074 .text                main_thread_a
+  000401c0 00000000 .text                $d.323
+  00040234 000000a0 .text                main_thread_b
+  00040234 00000000 .text                $d.324
+  000402d4 00000042 .text                main
+  000402d4 00000000 .text                $s.9
+  00040318 00000010 .text                _get_cmdline
+  00040318 00000000 .text                $s.4
+  00040328 00000018 .text                __libc_done
+  00040328 00000000 .text                $s.20
+  00040340 0000001c .text                _exit_unlocked
+  00040340 00000000 .text                $s.33
+  0004035c 00000008 .text                memset
+  0004035c 00000000 .text                $d.7
+  00040364 00000012 .text                __init_threadlocal_timer
+  00040364 00000000 .text                $s.6
+  00040378 00000010 .text                __free_threadlocal_timer
+  00040378 00000000 .text                $s.7
+  00040388 00000010 .text                xscope_lock_init
+  00040388 00000000 .text                $d.89
+  00040398 00000008 .text                xscope_lock_deinit
+  00040398 00000000 .text                $d.90
+  000403a0 0000001c .text                xscope_lock_acquire
+  000403a0 00000000 .text                $d.91
+  000403bc 00000010 .text                xscope_lock_release
+  000403bc 00000000 .text                $d.92
+  000403cc 0000000c .text                xscope_get_io_config
+  000403cc 00000000 .text                $d.93
+  000403d8 00000010 .text                xscope_syscall_write
+  000403d8 00000000 .text                $s.13
+  000403e8 00000008 .text                xscope_user_init
+  000403e8 00000000 .text                $d.711
+  000403f0 000000e0 .text                xscope_constructor
+  000403f0 00000000 .text                $d.712
+  000404d0 0000007c .text                xscope_syscall_data_write
+  000404d0 00000000 .text                $d.729
+  0004054c 0000002c .text                delay_ticks
+  0004054c 00000000 .text                $s.62
+  00040578 00000000 .text                __start_other_cores
+  00040578 00000000 .text                $s.2
+  000405c4 0000007a .text                puts
+  000405c4 00000000 .text                $s.26
+  00040640 00000024 .text                iprintf
+  00040640 00000000 .text                $s.8
+  00040670 00000050 .text                xscope_int
+  00040670 00000000 .text                $d.31
+  0004068c 00000000 .text                xscope_int_init_ret
+  000406a4 00000000 .text                xscope_int_unlock
+  000406a8 00000000 .text                xscope_int_ret
+  000406ac 00000000 .text                xscope_int_chan_init
+  000406c0 00000014 .text                strlen
+  000406c0 00000000 .text                $s.4
+  000406d4 00000008 .text                memcpy
+  000406d4 00000000 .text                __memcpy_4
+  000406d4 00000000 .text                $d.9
+  000406dc 00000024 .text                memmove
+  000406dc 00000000 .text                $s.10
+  00040700 00000008 .text                _DoSyscall
+  00040700 00000000 .text                $s.4
+  00040708 00000008 .text                __call_exitprocs_impl
+  00040708 00000000 .text                $s.11
+  00040710 0000000a .text                __call_exitprocs
+  00040710 00000000 .text                $s.12
+  0004071c 0000000a .text                _cleanup
+  0004071c 00000000 .text                $s.12
+  00040728 0000000e .text                _done
+  00040728 00000000 .text                $s.5
+  00040738 00000010 .text                _exit
+  00040738 00000000 .text                $s.5
+  00040748 0000000c .text                __alloc_libc_hwlock
+  00040748 00000000 .text                $s.54
+  00040754 00000020 .text                __lock_fair_acquire
+  00040754 00000000 .text                $s.63
+  00040774 0000000c .text                __lock_fair_release
+  00040774 00000000 .text                $s.65
+  00040780 00000010 .text                __lock_recursive_init
+  00040780 00000000 .text                $s.66
+  00040790 0000003c .text                __lock_recursive_acquire
+  00040790 00000000 .text                $s.68
+  000407cc 0000001e .text                __lock_recursive_release
+  000407cc 00000000 .text                $s.70
+  000407ec 00000020 .text                _DoSyscallErrno
+  000407ec 00000000 .text                $s.8
+  0004080c 0000000e .text                write_pswitch_reg
+  0004080c 00000000 .text                $s.44
+  0004081c 00000054 .text                write_switch_reg
+  0004081c 00000000 .text                $s.47
+  00040840 00000000 .text                build_return_no_ack
+  00040848 00000000 .text                write_switch_reg_send
+  00040862 00000000 .text                write_switch_reg_return_0
+  00040868 00000000 .text                write_switch_reg_free_and_return_1
+  00040870 0000000a .text                get_local_tile_id
+  00040870 00000000 .text                $s.49
+  0004087c 00000008 .text                xscope_gettime
+  0004087c 00000000 .text                $d.211
+  00040884 00000008 .text                xscope_gettime_local_timer
+  00040884 00000000 .text                $d.212
+  0004088c 0000001c .text                xscope_wait
+  0004088c 00000000 .text                $d.213
+  000408a8 0000001c .text                xscope_start_ref_clock
+  000408a8 00000000 .text                $d.214
+  000408c4 0000001c .text                xscope_stop_ref_clock
+  000408c4 00000000 .text                $d.215
+  000408e0 0000000c .text                xscope_tx_char
+  000408e0 00000000 .text                $d.71
+  000408ec 00000038 .text                xscope_tx_int
+  000408ec 00000000 .text                $d.73
+  00040924 0000000c .text                xscope_tx_end
+  00040924 00000000 .text                $d.74
+  00040930 00000010 .text                xscope_tx_init
+  00040930 00000000 .text                $d.75
+  00040940 0000000c .text                xscope_tx_deinit
+  00040940 00000000 .text                $d.76
+  0004094c 0000000e .text                __udivdi3
+  0004094c 00000000 .text                $s.8
+  0004095c 00000016 .text                __start_core
+  0004095c 00000000 .text                $s.12
+  00040974 00000010 .text                __sfp_lock_acquire
+  00040974 00000000 .text                $s.118
+  00040984 0000005c .text                __sinit
+  00040984 00000000 .text                $s.119
+  000409e0 00000010 .text                __sfp_lock_release
+  000409e0 00000000 .text                $s.120
+  000409f0 00000048 .text                std
+  000409f0 00000000 .text                $s.123
+  00040a38 00000010 .text                _cleanup_impl
+  00040a38 00000000 .text                $s.124
+  00040a48 000002ea .text                __sfvwrite
+  00040a48 00000000 .text                $s.44
+  00040d34 00000b50 .text                vfiprintf
+  00040d34 00000000 .text                $s.328
+  00041884 00000028 .text                __sprint
+  00041884 00000000 .text                $s.329
+  000418ac 00000010 .text                __errno
+  000418ac 00000000 .text                $s.6
+  000418bc 00000022 .text                xscope_xlink_put_ch
+  000418bc 00000000 .text                $s.32
+  000418da 00000000 .text                xscope_xlink_outt
+  000418dc 00000000 .text                xscope_xlink_put_ch_ret
+  000418e0 00000016 .text                xscope_xlink_init
+  000418e0 00000000 .text                $s.33
+  000418f8 00000016 .text                xscope_xlink_deinit
+  000418f8 00000000 .text                $s.34
+  00041910 00000014 .text                xscope_xlink_put_ct
+  00041910 00000000 .text                $s.35
+  00041922 00000000 .text                xscope_xlink_put_ct_ret
+  00041924 0000001c .text                xscope_xlink_start_token
+  00041924 00000000 .text                $s.36
+  0004193e 00000000 .text                xscope_xlink_start_token_ret
+  00041940 00000202 .text                __udivmoddi4
+  00041940 00000000 .text                $s.6
+  00041b44 000000ac .text                __malloc
+  00041b44 00000000 .text                $s.29
+  00041bf0 0000001e .text                malloc
+  00041bf0 00000000 .text                $s.30
+  00041c10 000000a0 .text                _fwalk
+  00041c10 00000000 .text                $s.24
+  00041cb0 000001bc .text                _fflush
+  00041cb0 00000000 .text                $s.43
+  00041e6c 00000044 .text                __sread
+  00041e6c 00000000 .text                $s.33
+  00041eb0 0000005c .text                __swrite
+  00041eb0 00000000 .text                $s.34
+  00041f0c 0000004c .text                __sseek
+  00041f0c 00000000 .text                $s.35
+  00041f58 00000012 .text                __sclose
+  00041f58 00000000 .text                $s.36
+  00041f6c 000000cc .text                __swsetup
+  00041f6c 00000000 .text                $s.16
+  00042038 0000008a .text                realloc
+  00042038 00000000 .text                $s.26
+  000420c4 00000074 .text                __free
+  000420c4 00000000 .text                $s.19
+  00042138 0000001a .text                free
+  00042138 00000000 .text                $s.20
+  00042154 0000001e .text                memchr
+  00042154 00000000 .text                $s.4
+  00042174 00000012 .text                __umoddi3
+  00042174 00000000 .text                $s.8
+  00042188 00000010 .text                __malloc_lock
+  00042188 00000000 .text                $s.17
+  00042198 0000000e .text                __malloc_unlock
+  00042198 00000000 .text                $s.18
+  000421a8 00000012 .text                _read
+  000421a8 00000000 .text                $s.4
+  000421bc 00000012 .text                _lseek
+  000421bc 00000000 .text                $s.4
+  000421d0 0000000e .text                _close
+  000421d0 00000000 .text                $s.4
+  000421e0 00000060 .text                __smakebuf
+  000421e0 00000000 .text                $s.8
+  00042264 00000000 .cp.rodata           _cp
+  00042264 00000000 .cp.rodata           .cp.rodata
+  00042264 00000000 .cp.rodata           chanends_to_setup
+  00042268 00000000 .cp.rodata           .cp.rodata
+  0004226c 00000000 .cp.rodata           .cp.rodata
+  00042270 00000000 .cp.rodata           .cp.rodata
+  00042270 00000000 .cp.rodata.4         .cp.rodata.4
+  00042270 00000010 .cp.rodata.4         vfiprintf.blanks
+  00042280 00000010 .cp.rodata.4         vfiprintf.zeroes
+  00042290 00000000 .cp.const4           initial_dp
+  00042294 00000000 .cp.const4           dp_bss_large_start
+  00042298 00000000 .cp.const4           .cp.const4
+  00042298 00000000 .cp.const4           ctor_list_ptr
+  0004229c 00000000 .cp.const4           .cp.const4
+  0004229c 00000000 .cp.const4           dtor_list_ptr
+  000422a0 00000000 .cp.const4           .cp.const4
+  000422a0 00000000 .cp.const4           initial_sp
+  000422a4 00000000 .cp.const4           dp_bss_size
+  000422a8 00000000 .cp.const4           dp_bss_large_size
+  000422ac 00000000 .cp.const4           dtors_size
+  000422b0 00000000 .cp.const4           ctors_size
+  000422b4 00000000 .cp.rodata.cst4      .cp.rodata.cst4
+  000422b4 00000000 .cp.rodata.cst4      .cp.rodata.cst4
+  000422b4 00000000 .cp.rodata.cst4      .cp.rodata.cst4
+  000422b4 00000000 .cp.rodata.cst4      .cp.rodata.cst4
+  000422b4 00000000 .cp.rodata.cst4      .cp.rodata.cst4
+  000422b4 00000000 .cp.rodata.cst4      .cp.rodata.cst4
+  000422b4 00000000 .cp.rodata.cst4      .cp.rodata.cst4
+  000422b4 00000000 .cp.rodata.cst4      .cp.rodata.cst4
+  000422d4 00000000 .cp.rodata.string    .cp.rodata.string
+  000422d4 00000000 .cp.rodata.string    .cp.rodata.string
+  000422d4 00000000 .cp.rodata.string    .cp.rodata.string
+  000422d4 00000000 .cp.rodata.string    .cp.rodata.string
+  000423a4 00000000 .ctors               _CTOR_LIST_
+  000423a4 00000000 .ctors               .ctors
+  000423a8 00000000 .dp.data             _dp
+  000423a8 00000000 .bss                 _fbss
+  000423a8 00000000 .dtors               _DTOR_LIST_
+  000423a8 00000000 .dtors               _DTOR_END_
+  000423a8 00000000 .dp.data             .dp.data
+  000423a8 00000020 .dp.data             __timers
+  000423a8 00000000 .dp.data             .dp.data
+  000423a8 00000000 .ctors               .ctors
+  000423a8 00000000 .dtors               .dtors
+  000423a8 00000000 .ctors               _CTOR_END_
+  000423a8 00000000 .bss                 _ebss
+  000423c8 00000004 .dp.data             XSCOPE_REDIRECT_IO
+  000423c8 00000000 .dp.data             .dp.data
+  000423cc 00000004 .dp.data             __sodChan
+  000423cc 00000000 .dp.data             .dp.data
+  000423d0 00000000 .dp.data             __sodFlag
+  000423d0 00000000 .dp.data             .dp.data
+  000423d4 00000000 .dp.data             __sodEnd
+  000423d8 00000000 .dp.data.4           .dp.data.4
+  000423d8 00000010 .dp.data.4           par.desc.1
+  000423e8 00000000 .dp.data.4           .dp.data.4
+  000423e8 00000004 .dp.data.4           xscope_ref_clk
+  000423e8 00000000 .dp.data.4           .dp.data.4
+  000423ec 00000000 .dp.data.4           .dp.data.4
+  000423ec 00000004 .dp.data.4           __stdin
+  000423f0 00000004 .dp.data.4           __stdout
+  000423f4 00000004 .dp.data.4           __stderr
+  000423f8 00000008 .dp.data.4           __sfp_lock
+  00042400 00000008 .dp.data.4           __sinit_lock
+  00042408 00000000 .dp.data.4           .dp.data.4
+  00042408 00000004 .dp.data.4           __malloc_limit
+  0004240c 00000004 .dp.data.4           __malloc_end
+  00042410 00000002 .dp.rodata           tile
+  00042418 00000000 .dp.bss              _fdp.bss
+  00042418 00000000 .dp.bss              .dp.bss
+  00042418 00000000 .dp.bss              .dp.bss
+  00042418 0000000c .dp.bss              __sglue
+  00042424 00000000 .dp.bss.4            .dp.bss.4
+  00042424 00000000 .dp.bss.4            .dp.bss.4
+  00042424 00000004 .dp.bss.4            xscope_lock
+  00042428 00000000 .dp.bss.4            .dp.bss.4
+  00042428 00000004 .dp.bss.4            __libc_hwlock
+  0004242c 00000004 .dp.bss.4            __sdidinit
+  0004242c 00000000 .dp.bss.4            .dp.bss.4
+  0004242c 00000000 .dp.bss.4            .dp.bss.4
+  00042430 00000114 .dp.bss.4            __sf
+  00042544 00000000 .dp.bss.4            .dp.bss.4
+  00042544 00000020 .dp.bss.4            _errno
+  00042564 00000000 .dp.bss.4            .dp.bss.4
+  00042564 00000004 .dp.bss.4            __malloc_freelist
+  00042568 00000000 .dp.bss.4            .dp.bss.4
+  00042568 00000008 .dp.bss.4            __malloc_lock_object
+  00042570 00000000 .dp.bss.large        _fdp.bss.large
+  00042570 00000000 .dp.bss.large        _edp.bss.large
+  00042570 00000000 .dp.bss.4            _edp.bss
+
+
+Memory map for node 32770, tile 0
+==================================
+
+Sections:
+
+  Name                 Start    Length
+  -------------------- -------- --------
+  .text                00040000 0000018c
+  .cp.rodata           0004018c 00000018
+  .bss                 000401a4 00000000
+  .cp.rodata.4         000401a4 00000000
+  .ctors               000401a4 00000000
+  .dtors               000401a4 00000000
+  .dp.data             000401a4 0000001c
+  .dp.bss              000401c0 00000000
+  .dp.bss.4            000401c0 00000000
+  .dp.bss.large        000401c0 00000000
+  .dp.rodata           000401c0 00000000
+
+Symbols:
+
+  Address  Size     Section              Name
+  -------- -------- -------------------- --------------------
+  00040000 00000000 .text                _start
+  00040000 00000000 .text                $s.58
+  00040042 00000000 .text                disableLinks
+  0004005e 00000000 .text                nodeIdLoop
+  000400a6 00000000 .text                setDimensionReg
+  000400c2 00000000 .text                sayHello8
+  000400da 00000000 .text                invokeXsscHello8
+  000400f2 00000000 .text                setXsscSysFreq8
+  00040100 00000000 .text                sayHello0
+  0004011c 0000000a .text                write_sswitch_reg
+  0004011c 00000000 .text                $s.62
+  00040126 0000000a .text                write_sswitch_reg_no_ack
+  00040126 00000000 .text                $s.64
+  00040130 00000050 .text                write_switch_reg
+  00040130 00000000 .text                $s.66
+  00040150 00000000 .text                build_return_no_ack
+  00040158 00000000 .text                write_switch_reg_send
+  00040172 00000000 .text                write_switch_reg_return_0
+  00040178 00000000 .text                write_switch_reg_free_and_return_1
+  00040180 00000008 .text                _done
+  00040180 00000000 .text                $s.70
+  00040188 00000004 .text                _DoSyscall
+  00040188 00000000 .text                $s.71
+  0004018c 00000000 .cp.rodata           _cp
+  0004018c 00000000 .cp.rodata           .cp.rodata
+  0004018c 00000000 .cp.rodata           xs1g_link_ports
+  000401a4 00000000 .dp.data             _dp
+  000401a4 00000000 .bss                 _fbss
+  000401a4 00000000 .ctors               _CTOR_LIST_
+  000401a4 00000000 .dtors               _DTOR_LIST_
+  000401a4 00000000 .dp.data             .dp.data
+  000401a4 00000000 .dp.data             xlink8RegVal
+  000401a4 00000000 .bss                 _ebss
+  000401a4 00000000 .ctors               _CTOR_END_
+  000401a4 00000000 .dtors               _DTOR_END_
+  000401a8 00000000 .dp.data             xlink0RegVal
+  000401ac 00000000 .dp.data             dirBits0
+  000401b0 00000000 .dp.data             dirBits1
+  000401b4 00000000 .dp.data             treeLinkProgValThere8
+  000401b8 00000000 .dp.data             .dp.data
+  000401b8 00000000 .dp.data             __sodFlag
+  000401bc 00000000 .dp.data             __sodEnd
+  000401c0 00000000 .dp.bss              _fdp.bss
+  000401c0 00000000 .dp.bss.large        _fdp.bss.large
+  000401c0 00000000 .dp.bss.4            _edp.bss
+  000401c0 00000000 .dp.bss.large        _edp.bss.large
+
+

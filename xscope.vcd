@@ -1,0 +1,52 @@
+$timescale
+  10.000000 ns
+$end
+$var wire 32 0 THREAD0_Result $end
+$var wire 32 1 THREAD1_i $end
+$var wire 32 2 THREAD1_Accumulation $end
+$var wire 1 255 Missing_Data $end
+$enddefinitions $end
+#843
+b0 0
+#3469
+b0 1
+#3485
+b1 2
+#6096
+b1 1
+#6112
+b10 2
+#8723
+b10 1
+#8739
+b11 2
+#11350
+b11 1
+#11366
+b100 2
+#13977
+b100 1
+#13993
+b101 2
+#16604
+b101 1
+#16620
+b110 2
+#19231
+b110 1
+#19247
+b111 2
+#21858
+b111 1
+#21874
+b1000 2
+#24485
+b1000 1
+#24501
+b1001 2
+#27236
+b1001 1
+#27252
+b1010 2
+#29846
+b1010 0

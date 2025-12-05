@@ -1,0 +1,14 @@
+[dumpfile] "/Users/davidb/XMOS/Customers/AudioTonix/AllenHeath/xscopeIssue/xScopexCore200_cmake_min_modv2/xscope.vcd"
+[savefile] "/Users/davidb/XMOS/Customers/AudioTonix/AllenHeath/xscopeIssue/xScopexCore200_cmake_min_modv2/xscope.gtkw"
+
+@22
+THREAD0_Result[31:0]
+
+@22
+THREAD1_i[31:0]
+
+@22
+THREAD1_Accumulation[31:0]
+
+@22
+Missing_Data
